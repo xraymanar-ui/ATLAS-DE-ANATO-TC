@@ -1,0 +1,6 @@
+{
+  "name": "El Profe TC Pro",
+  "description": "Atlas de anatomía tomográfica multiplanar (axial, coronal y sagital) con imágenes reales y generador de láminas PDF y diapositivas para clase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
